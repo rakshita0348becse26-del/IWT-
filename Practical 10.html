@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Styling Webpage</title>
+
+    <!-- Internal CSS -->
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            width: 100%;
+            background-color: lightblue;
+            text-align: center;
+            padding: 25px;
+        }
+
+        h1 {
+            color: darkblue;
+            font-size: 35px;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-size: 18px;
+        }
+
+        section {
+            width: 100%;
+            padding: 20px;
+            background-color: white;
+        }
+
+        h2 {
+            color: darkgreen;
+            font-size: 25px;
+        }
+
+        p {
+            color: #444;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        ul {
+            color: purple;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .box {
+            background-color: #e6f2ff;
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        .special {
+            color: red;
+            font-weight: bold;
+        }
+
+        #example {
+            color: blue;
+            font-style: italic;
+        }
+
+        footer {
+            width: 100%;
+            background-color: lightblue;
+            text-align: center;
+            padding: 20px;
+            font-size: 17px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Welcome to CSS Styling</h1>
+        <p>Learn HTML and CSS for Webpage Designing</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#types">Types</a>
+        <a href="#advantages">Advantages</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Introduction to CSS</h2>
+
+        <p>
+            CSS stands for Cascading Style Sheets.
+            It is a styling language used to design
+            and decorate HTML webpages. CSS controls
+            the layout, colors, fonts, spacing and
+            appearance of a webpage.
+        </p>
+
+        <p>
+            CSS makes websites attractive, organized
+            and easy to use. It also helps developers
+            maintain the same design on multiple pages.
+        </p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About CSS</h2>
+
+        <div class="box">
+            <p>
+                CSS is used along with HTML to create
+                beautiful and user-friendly websites.
+                HTML provides the structure, while CSS
+                provides the design and appearance.
+            </p>
+        </div>
+
+        <p class="special">
+            CSS improves the presentation of a webpage.
+        </p>
+    </section>
+
+    <!-- Types of CSS -->
+    <section id="types">
+        <h2>Types of CSS</h2>
+
+        <h3>1. Inline CSS</h3>
+        <p style="color:red; font-weight:bold;">
+            Inline CSS is written inside the HTML element
+            using the style attribute.
+        </p>
+
+        <h3>2. Internal CSS</h3>
+        <p>
+            Internal CSS is written inside the style tag
+            in the head section of an HTML document.
+        </p>
+
+        <h3>3. External CSS</h3>
+        <p>
+            External CSS is written in a separate CSS file
+            and connected to HTML using the link tag.
+        </p>
+    </section>
+
+    <!-- Selectors -->
+    <section>
+        <h2>CSS Selectors</h2>
+
+        <p>
+            Selectors are used to select HTML elements
+            and apply styles to them.
+        </p>
+
+        <ul>
+            <li>Element Selector – Selects HTML elements.</li>
+            <li>Class Selector – Selects elements using a class.</li>
+            <li>ID Selector – Selects an element using an ID.</li>
+            <li>Universal Selector – Selects all elements.</li>
+        </ul>
+
+        <p id="example">
+            This paragraph demonstrates the ID selector.
+        </p>
+    </section>
+
+    <!-- Colors and Units -->
+    <section>
+        <h2>CSS Colors and Units</h2>
+
+        <p>
+            CSS provides different colors to make
+            webpages attractive. Colors can be written
+            using color names, HEX codes and RGB values.
+        </p>
+
+        <ul>
+            <li>Red – Color name</li>
+            <li>#0000FF – HEX color</li>
+            <li>rgb(0, 128, 0) – RGB color</li>
+        </ul>
+
+        <p>
+            CSS units are used to set the size of text,
+            margins, padding and other elements.
+        </p>
+
+        <ul>
+            <li>px – Pixels</li>
+            <li>% – Percentage</li>
+            <li>em – Relative to parent font size</li>
+            <li>rem – Relative to root font size</li>
+        </ul>
+    </section>
+
+    <!-- Typography -->
+    <section>
+        <h2>Typography and Text Styling</h2>
+
+        <p style="font-size:22px;">
+            This is an example of font size.
+        </p>
+
+        <p style="font-weight:bold;">
+            This is bold text.
+        </p>
+
+        <p style="font-style:italic;">
+            This is italic text.
+        </p>
+
+        <p style="text-decoration:underline;">
+            This is underlined text.
+        </p>
+
+        <p style="text-align:center;">
+            This text is center aligned.
+        </p>
+    </section>
+
+    <!-- Advantages -->
+    <section id="advantages">
+        <h2>Advantages of CSS</h2>
+
+        <ul>
+            <li>Improves the appearance of websites.</li>
+            <li>Makes webpages attractive and colorful.</li>
+            <li>Saves time and reduces repeated code.</li>
+            <li>Controls font size, style and colors.</li>
+            <li>Provides better webpage layout.</li>
+            <li>Makes website design consistent.</li>
+            <li>Supports responsive web design.</li>
+        </ul>
+    </section>
+
+    <!-- Conclusion -->
+    <section>
+        <h2>Conclusion</h2>
+
+        <p>
+            CSS is an important part of web development.
+            It helps create attractive, simple and
+            user-friendly websites. By using different
+            CSS properties and selectors, we can improve
+            the design and readability of webpages.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Created by Using HTML and CSS</p>
+        <p>Thank You for Visiting Our Webpage!</p>
+    </footer>
+
+</body>
+</html>
